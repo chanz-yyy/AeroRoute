@@ -1,0 +1,5 @@
+policy,seed,bags,delivered,on_time,late,security_hold,unfinished,mean_seconds,p95_seconds,reroutes,route_calls,peak_waiting,elapsed_seconds,throughput_per_minute
+static-fifo,42,120,120,110,10,0,0,76.94,128,25,6518,37,375,19.20
+adaptive-fifo,42,120,120,110,10,0,0,75.95,128,82,6619,36,374,19.25
+static-slack,42,120,120,120,0,0,0,81.31,231,51,16374,38,389,18.51
+adaptive-slack,42,120,120,120,0,0,0,76.40,219,93,17691,37,374,19.25
